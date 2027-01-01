@@ -44,7 +44,7 @@
 
 - **[Minimal sections of Cartesian powers of symmetric convex bodies](papers/block-sections-cartesian-powers.pdf)**
   - **Problem** — Which sections of $K^m$ defined by a single nontrivial relation $\sum_i a_i x_i=0$ have least volume for an origin-symmetric convex body $K$?
-  - **Main result** — The minimum is $\operatorname{vol}(K)^{m-1}$, attained exactly when the relation fixes one factor at the origin.
+  - **Main result** — The minimum is $\mathrm{vol}(K)^{m-1}$, attained exactly when the relation fixes one factor at the origin.
 
 - **[Extremal hyperplane sections of the cube at prescribed distance](papers/fixed-offset-cube-sections.pdf)**
   - **Problem** — Which hyperplane sections of a cube have smallest and largest volume at a given positive distance from its center?

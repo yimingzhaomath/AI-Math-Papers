@@ -1,5 +1,5 @@
 - **[A dynamical criterion for the interior Lₚ Minkowski problem](papers/sublinear-minkowski-range.pdf)**
-  - **Problem** — Which measures are $L_p$ surface area measures of convex bodies containing the origin in their interiors for $0<p<1$?
+  - **Problem** — Which measures are $L_p$ surface area measures of convex bodies containing the origin in their interiors for $0 \lt p \lt 1$?
   - **Main result** — For $n\ge 2$, a solution exists exactly when the measure charges every open hemisphere and an explicit limit is positive. The limit gives the best centered inradius-to-circumradius ratio.
 
 - **[A finite-dimensional criterion for the centro-affine Minkowski problem](papers/centro-affine-range.pdf)**
@@ -7,8 +7,8 @@
   - **Main result** — A finite-dimensional criterion characterizes existence without symmetry assumptions. A convergent iteration reconstructs the body.
 
 - **[Uniqueness in the chord Minkowski problem](papers/chord-minkowski-uniqueness.pdf)**
-  - **Problem** — Does the $q$th chord measure determine a convex body up to translation?
-  - **Main result** — For $n\ge 2$ and $q>n+1+\beta_\ast$, with $2<\beta_\ast<3$, three pairwise nonhomothetic boxes share a chord measure. One is incongruent to the other two.
+  - **Problem** — Does the chord measure of order $q$ determine a convex body up to translation?
+  - **Main result** — For $n\ge 2$ and $q \gt n+1+\beta_\ast$, with $2 \lt \beta_\ast \lt 3$, three pairwise nonhomothetic boxes share a chord measure. One is incongruent to the other two.
 
 - **[The range of Gaussian surface area measures](papers/gaussian-surface-area.pdf)**
   - **Problem** — Which measures on the sphere arise as Gaussian surface area measures of convex bodies containing the origin in their interiors?
@@ -19,23 +19,23 @@
   - **Main result** — Exactly in dimensions up to seven. In every higher dimension, some convex body has a zero with positive real part.
 
 - **[Integrability of surface area measures of convex sets asymptotic to a cone](papers/asymptotic-cone-measure-growth.pdf)**
-  - **Problem** — Must $\int_0^{\pi/2} A(t)^{1/(n-1)}\,dt$ be finite, where $A(t)$ measures surface area with normals more than angle $t$ inside the polar cone?
+  - **Problem** — Must $\int_0^{\pi/2} A(t)^{1/(n-1)}\thinspace\mathrm{d}t$ be finite, where $A(t)$ measures surface area with normals more than angle $t$ inside the polar cone?
   - **Main result** — No. In each dimension $n\ge 3$, the sharp threshold for integrating $[tA(t)^{1/(n-1)}]^q$ against $dt/t$ is $q\ge n-1$.
 
 - **[The weighted Blaschke–Santaló inequality for homogeneous potentials of degree at most two](papers/weighted-santalo-homogeneous-potentials.pdf)**
-  - **Problem** — Which even, strictly convex homogeneous potentials, $C^2$ away from the origin, of degree $1<p\le 2$ satisfy the weighted Blaschke–Santaló inequality?
+  - **Problem** — Which even, strictly convex homogeneous potentials, $C^2$ away from the origin, of degree $1 \lt p\le 2$ satisfy the weighted Blaschke–Santaló inequality?
   - **Main result** — In dimensions $n\ge 2$, the sharp constant is infinite below degree two. At degree two, the inequality holds exactly for positive definite quadratic forms.
 
 - **[The weighted Blaschke–Santaló inequality for homogeneous potentials of degree larger than two](papers/weighted-santalo-above-two.pdf)**
-  - **Problem** — Which even, strictly convex homogeneous potentials, $C^2$ away from the origin, of degree $p>2$ satisfy the weighted Blaschke–Santaló inequality?
-  - **Main result** — A family of convex minimization problems characterizes the inequality. For a fixed smooth, strictly convex planar norm ball, some $p>2$ works exactly when the inverse Gauss map is Hölder continuous.
+  - **Problem** — Which even, strictly convex homogeneous potentials, $C^2$ away from the origin, of degree $p \gt 2$ satisfy the weighted Blaschke–Santaló inequality?
+  - **Main result** — A family of convex minimization problems characterizes the inequality. For a fixed smooth, strictly convex planar norm ball, some $p \gt 2$ works exactly when the inverse Gauss map is Hölder continuous.
 
 - **[A counterexample to Jerison’s two hyperplane conjecture](papers/jerison-two-hyperplane.pdf)**
   - **Problem** — Must both halves of a least-perimeter bisection of a symmetric convex body contain opposite caps of uniformly positive volume fraction?
   - **Main result** — No. In every dimension $n\ge 4002$, no positive fraction works even if it may depend on the dimension.
 
 - **[Convex hulls of isoperimetric regions of log-concave measures](papers/isoperimetric-convex-hull.pdf)**
-  - **Problem** — Can a convex set of mass bounded away from one always contain an isoperimetric region of prescribed mass $0<\alpha<1/2$ for a strictly log-concave probability measure?
+  - **Problem** — Can a convex set of mass bounded away from one always contain an isoperimetric region of prescribed mass $0 \lt \alpha \lt 1/2$ for a strictly log-concave probability measure?
   - **Main result** — No. In every dimension $n\ge 2$ and for every such $\alpha$, the region can have full convex hull even after removing any null set.
 
 - **[The isoperimetric inequality for floating areas on the sphere](papers/spherical-floating-area.pdf)**
@@ -59,12 +59,12 @@
   - **Main result** — For $n\ge 3$, the maximizing normals switch from square-face diagonals to main diagonals as the cube grows. Both tie at a unique threshold that decreases strictly with dimension.
 
 - **[The dilation Gaussian Busemann–Petty problem in dimensions five and six](papers/gaussian-busemann-petty.pdf)**
-  - **Problem** — If every central hyperplane section of $rK$ has at most the Gaussian measure of the corresponding section of $rL$ for all $r>0$, must the same hold for the origin-symmetric bodies $K$ and $L$?
+  - **Problem** — If every central hyperplane section of $rK$ has at most the Gaussian measure of the corresponding section of $rL$ for all $r \gt 0$, must the same hold for the origin-symmetric bodies $K$ and $L$?
   - **Main result** — No. Bodies of revolution give counterexamples in both dimensions five and six.
 
 - **[Affine quermassintegrals of the cross-polytope](papers/affine-quermassintegrals.pdf)**
   - **Problem** — Is the normalized affine quermassintegral for $k$-dimensional projections always bounded by $C\sqrt{n/k}$ for an absolute constant $C$?
-  - **Main result** — No. The cross-polytope gives a lower bound of $\sqrt n/17$ for $1\le k\le\log n/(2\log 5)$. The universal upper bound of order $\sqrt n$ is sharp.
+  - **Main result** — No. The cross-polytope gives a lower bound of $\frac{\sqrt n}{17}$ for $1\le k\le\frac{\log n}{2\log 5}$. The universal upper bound of order $\sqrt n$ is sharp.
 
 - **[Iterations of the intersection body operator](papers/intersection-body-iterates.pdf)**
   - **Problem** — Do repeated applications of the intersection body operator to any star body converge to the ball in Banach–Mazur distance?
